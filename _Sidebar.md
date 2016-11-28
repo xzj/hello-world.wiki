@@ -1,3 +1,3 @@
-1 Menu 1
-2 Menu 2
-3 Menu 3
+- Menu 1
+- Menu 2
+- Menu 3
